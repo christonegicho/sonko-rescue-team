@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Sonko Rescue Team - Emergency Response Services"/>
+  <meta name="keywords" content="Emergency Rescue, Ambulance Nairobi, Sonko Rescue, Disaster Response Kenya, Free Medical Services"/>
+  <meta name="author" content="Sonko Rescue Team"/>
+  <title>Sonko Rescue Team</title>
+  <link rel="stylesheet" href="style.css"/>
+  <!-- Favicon & Icons -->
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+
+
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo-container">
+        <img src="logo.jpg" alt="Sonko Rescue Team Logo" class="logo-img">
+        
+        <h1 class="logo-text">Sonko Rescue Team</h1>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html" class="nav-link active">Home</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="impact.html" class="nav-link">Impact</a></li>
+        <li><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+        <li><a href="donate.html" class="nav-link">Donate</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" aria-label="Toggle menu" id="menuToggle">&#9776;</div>
+    </nav>
+  </header>
+
+<section id="volunteer" class="volunteer fade-in">
+  <h2>Join Us – Become a Volunteer</h2>
+  <p class="volunteer-intro">
+    At Sonko Rescue Team, every life saved, every family supported, and every disaster response begins with people like you — passionate individuals driven by purpose, not profit. We’re not just building a team, we’re building a movement. Be part of it.
+  </p>
+
+  <div class="volunteer-grid">
+    <div class="volunteer-box">
+      <h3>🚑 Emergency Responders</h3>
+      <p>Train with our medics and join rapid rescue missions during medical emergencies, fire outbreaks, or floods.</p>
+    </div>
+    <div class="volunteer-box">
+      <h3>🩺 Medical Professionals</h3>
+      <p>Doctors, nurses, paramedics – your expertise saves lives in our free mobile clinics and health camps.</p>
+    </div>
+    <div class="volunteer-box">
+      <h3>📦 Relief Distribution</h3>
+      <p>Help pack and distribute food, clothing, and water to families during crises, holidays, and outreach drives.</p>
+    </div>
+    <div class="volunteer-box">
+      <h3>💬 Community Mobilizers</h3>
+      <p>Spread awareness, organize events, and ensure every voice in the slums, streets, and estates is heard and helped.</p>
+    </div>
+    <div class="volunteer-box">
+      <h3>🎤 Event & Program Support</h3>
+      <p>Assist in planning mass weddings, funerals, health campaigns, and community celebrations that bring hope to the forgotten.</p>
+    </div>
+    <div class="volunteer-box">
+      <h3>💡 Youth & Talent Leaders</h3>
+      <p>Mentor, train or empower youth through skills, sports, and art in our empowerment initiatives.</p>
+    </div>
+  </div>
+
+   <div class="volunteer-cta">
+      <p><strong>No uniform? No problem.</strong> We provide training, gear, and support. All you need is a heart willing to help.</p>
+      <a href="#" class="volunteer-btn" id="showFormBtn">Apply to Volunteer</a>
+    </div>
+  </section>
+
+  <!-- Hidden Form Section -->
+  <div class="volunteer-form-container" id="volunteerFormContainer" style="display: none;">
+    <h3>Volunteer Application Form</h3>
+    <form id="volunteerForm">
+      <input type="text" name="fullname" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <select name="area" required>
+        <option value="" disabled selected>Select Area of Interest</option>
+        <option value="emergency">Emergency Response</option>
+        <option value="medical">Medical Support</option>
+        <option value="relief">Relief Distribution</option>
+        <option value="events">Event Support</option>
+        <option value="community">Community Outreach</option>
+        <option value="youth">Youth Empowerment</option>
+      </select>
+      <textarea name="message" placeholder="Tell us why you want to volunteer..." rows="5" required></textarea>
+      <button type="submit" class="btn">Submit Application</button>
+    </form>
+  </div>
+
+
+   <footer>
+    <p>© 2025 Sonko Rescue Team | Saving Lives Everyday</p>
+    <div class="social-icons">
+      <a href="#" target="_blank">Facebook</a> |
+      <a href="#" target="_blank">Twitter</a> |
+      <a href="#" target="_blank">Instagram</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
